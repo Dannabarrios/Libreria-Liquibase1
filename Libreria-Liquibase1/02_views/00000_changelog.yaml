@@ -1,0 +1,19 @@
+databaseChangeLog:
+  - changeSet:
+      id: 00002_views
+      author: dannabarrios@misena.edu.co
+      context: libreria
+      labels: HU-01
+      comment: Create libreria views
+      changes:
+        - tagDatabase:
+            tag: v1.0.1
+        - sqlFile:
+            path: 02_views/0001_create_views.sql
+            endDelimiter: \nGO
+            stripComments: false
+      rollback:
+        - sqlFile:
+            path: 11_rollbacks/02_views/0001_rollback_views.sql
+            endDelimiter: \nGO
+            stripComments: false

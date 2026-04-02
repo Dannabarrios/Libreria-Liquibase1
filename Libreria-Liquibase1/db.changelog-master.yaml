@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - include:
+      file: 01_tables/00000_changelog.yaml
+  - include:
+      file: 02_views/00000_changelog.yaml
+  - include:
+      file: 06_indexes/00000_changelog.yaml
+  - include:
+      file: 09_inserts/00000_changelog.yaml

@@ -1,0 +1,19 @@
+databaseChangeLog:
+  - changeSet:
+      id: 00004_inserts
+      author: dannabarrios@misena.edu.co
+      context: libreria
+      labels: HU-01
+      comment: Insert initial data libreria
+      changes:
+        - tagDatabase:
+            tag: v1.0.3
+        - sqlFile:
+            path: 09_inserts/0001_inserts.sql
+            endDelimiter: \nGO
+            stripComments: false
+      rollback:
+        - sqlFile:
+            path: 11_rollbacks/09_inserts/0001_rollback_inserts.sql
+            endDelimiter: \nGO
+            stripComments: false

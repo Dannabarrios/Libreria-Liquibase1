@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: postgres:13
+    container_name: postgres_libreria1
+    environment:
+      POSTGRES_PASSWORD: "1234"
+      POSTGRES_DB: libreria_db
+      POSTGRES_USER: postgres
+    ports:
+      - "5435:5432"

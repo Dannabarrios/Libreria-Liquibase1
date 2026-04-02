@@ -1,0 +1,19 @@
+databaseChangeLog:
+  - changeSet:
+      id: 00001_tables
+      author: dannabarrios@misena.edu.co
+      context: libreria
+      labels: HU-01
+      comment: Create libreria tables
+      changes:
+        - tagDatabase:
+            tag: v1.0.0
+        - sqlFile:
+            path: 01_tables/0001_create_tables.sql
+            endDelimiter: \nGO
+            stripComments: false
+      rollback:
+        - sqlFile:
+            path: 11_rollbacks/01_tables/0001_rollback_tables.sql
+            endDelimiter: \nGO
+            stripComments: false

@@ -1,0 +1,19 @@
+databaseChangeLog:
+  - changeSet:
+      id: 00003_indexes
+      author: dannabarrios@misena.edu.co
+      context: libreria
+      labels: HU-01
+      comment: Create libreria indexes
+      changes:
+        - tagDatabase:
+            tag: v1.0.2
+        - sqlFile:
+            path: 06_indexes/0001_create_indexes.sql
+            endDelimiter: \nGO
+            stripComments: false
+      rollback:
+        - sqlFile:
+            path: 11_rollbacks/06_indexes/0001_rollback_indexes.sql
+            endDelimiter: \nGO
+            stripComments: false
